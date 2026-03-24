@@ -1,8 +1,0 @@
-flowchart LR
-    A["Sensor roda dentro do laço principal, aguardando um valor fora do range determinado<br>30°C ±2°C"] -- Sensor detecta valor fora do range --> C("Interrupção é gerada")
-    C -- One --> D["Option 1"]
-    C -- Two --> E["Option 2"]
-    C -- Three --> F["fa:fa-car Option 3"]
-
-
-    C@{ shape: diam}
